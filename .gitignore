@@ -1,0 +1,12 @@
+# root
+node_modules/
+dist/
+*.log
+
+# web app
+web/.next/
+web/out/
+web/.env.local
+
+# misc
+*.DS_Store

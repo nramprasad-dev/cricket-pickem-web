@@ -1,0 +1,10 @@
+{
+  "name": "cricket-pickem",
+  "private": true,
+  "workspaces": [
+    "infra",
+    "services/api",
+    "web",
+    "scripts"
+  ]
+}
